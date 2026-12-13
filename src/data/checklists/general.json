@@ -1,0 +1,78 @@
+[
+  {
+    "id": "general-deliverables",
+    "label": "Concrete deliverables",
+    "category": "deliverable",
+    "keywords": ["deliverable", "output", "milestone", "prototype", "report", "document"],
+    "patterns": [
+      "\\b(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten)[-\\s]+(?:items?|deliverables?|sections?|modules?|reports?|documents?)\\b"
+    ],
+    "priority": 1,
+    "reason": "Exact deliverables and quantities to hand over are not specified.",
+    "question": "What concrete deliverables do you expect at the end of this project?"
+  },
+  {
+    "id": "general-features",
+    "label": "Core requirements",
+    "category": "feature",
+    "keywords": ["must support", "requirements", "workflow", "integration", "export", "import"],
+    "patterns": [],
+    "priority": 1,
+    "reason": "Specific functional requirements or workflows are not described.",
+    "question": "What specific tasks or capabilities must the final result support?"
+  },
+  {
+    "id": "general-content-owner",
+    "label": "Responsibilities and inputs",
+    "category": "responsibility",
+    "keywords": ["we will provide", "we'll send", "you handle", "assets ready", "client provides"],
+    "patterns": ["\\b(?:we|i|you)\\s+(?:will|can|'ll)\\s+(?:provide|supply|handle|manage|send)\\b"],
+    "priority": 2,
+    "reason": "Unclear what inputs you will provide vs. what we are responsible for.",
+    "question": "Which materials or accounts will your team provide, and what should we handle end-to-end?"
+  },
+  {
+    "id": "general-deadline",
+    "label": "Deadline",
+    "category": "date",
+    "keywords": ["deadline", "due date", "target date", "launch date"],
+    "patterns": [
+      "\\b\\d{1,2}\\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\b",
+      "\\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\s+\\d{1,2}\\b",
+      "\\b\\d{4}-\\d{2}-\\d{2}\\b"
+    ],
+    "priority": 1,
+    "reason": "No target completion date or schedule was given.",
+    "question": "What is your target completion date?"
+  },
+  {
+    "id": "general-budget",
+    "label": "Budget",
+    "category": "constraint",
+    "keywords": ["budget", "price range", "fixed price", "cost"],
+    "patterns": ["(?:\\$|USD|EUR|GBP|INR|₹|€|£)\\s*\\d+", "\\b\\d+\\s*(?:usd|eur|gbp|inr)\\b"],
+    "priority": 1,
+    "reason": "No budget range was shared.",
+    "question": "What budget range are you working within?"
+  },
+  {
+    "id": "general-definition-of-done",
+    "label": "Definition of done",
+    "category": "decision",
+    "keywords": ["definition of done", "acceptance criteria", "sign-off", "sign off", "approval"],
+    "patterns": ["\\b(?:done\\s+means|considered\\s+complete|final\\s+approval)\\b"],
+    "priority": 2,
+    "reason": "Acceptance criteria and final sign-off expectations are missing.",
+    "question": "How will we verify the work is complete and ready for final sign-off?"
+  },
+  {
+    "id": "general-revision-rounds",
+    "label": "Revision rounds",
+    "category": "decision",
+    "keywords": ["revisions", "revision rounds", "feedback rounds", "iterations"],
+    "patterns": ["\\b\\d+\\s+(?:rounds?\\s+of\\s+)?revisions?\\b"],
+    "priority": 3,
+    "reason": "Number of revision rounds or feedback cadence is not stated.",
+    "question": "How many rounds of revisions should we plan for?"
+  }
+]

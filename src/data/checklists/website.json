@@ -1,0 +1,190 @@
+[
+  {
+    "id": "website-pages",
+    "label": "Number of pages",
+    "category": "deliverable",
+    "keywords": ["landing page", "one-pager", "single page", "sitemap", "page list"],
+    "patterns": [
+      "\\b(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten)[-\\s]+pages?\\b",
+      "\\b(?:home|about|services|pricing|contact|faq|blog)\\s*(?:,|and|/)\\s*(?:home|about|services|pricing|contact|faq|blog)\\b"
+    ],
+    "priority": 1,
+    "reason": "Number of pages or site structure is not specified.",
+    "question": "How many pages do you need (e.g. Home, About, Services, Contact)?"
+  },
+  {
+    "id": "website-features",
+    "label": "Features and functions",
+    "category": "feature",
+    "keywords": [
+      "contact form",
+      "login",
+      "authentication",
+      "online ordering",
+      "booking",
+      "search",
+      "newsletter",
+      "analytics",
+      "cms",
+      "admin panel",
+      "shopping cart"
+    ],
+    "patterns": [],
+    "priority": 1,
+    "reason": "Required website features and interactive functions are not specified.",
+    "question": "Which specific features do you need (e.g. contact form, login, booking, CMS)?"
+  },
+  {
+    "id": "website-payments",
+    "label": "Payment and checkout details",
+    "category": "feature",
+    "requiresContext": [
+      "online ordering",
+      "online store",
+      "e-commerce",
+      "ecommerce",
+      "checkout",
+      "shopping cart"
+    ],
+    "keywords": [
+      "stripe",
+      "paypal",
+      "razorpay",
+      "square",
+      "shopify payments",
+      "apple pay",
+      "google pay",
+      "credit card",
+      "debit card",
+      "cash on delivery",
+      "upi",
+      "payment gateway",
+      "payment method",
+      "payment provider"
+    ],
+    "patterns": [
+      "\\b(?:pay\\s+via|accept\\s+payments?|payment\\s+(?:via|through|with|integration))\\b"
+    ],
+    "priority": 1,
+    "reason": "Online ordering or store functionality was requested without specifying a payment method or provider.",
+    "question": "Which payment methods or providers (e.g. Stripe, PayPal, Razorpay, cash on delivery) should checkout support?"
+  },
+  {
+    "id": "website-content-owner",
+    "label": "Content owner (text and photos)",
+    "category": "responsibility",
+    "keywords": [
+      "copywriting",
+      "stock photos",
+      "content ready",
+      "copy is ready",
+      "text is ready",
+      "photos are ready",
+      "images are ready"
+    ],
+    "patterns": [
+      "\\b(?:we|i|client|you)\\s+(?:will|can|'ll)\\s+(?:provide|supply|write|send|prepare)\\s+(?:the\\s+|all\\s+)?(?:copy|content|text|photos|images|product\\s+photos)\\b",
+      "\\b(?:our|my)\\s+(?:copy|content|text|photos|images|product\\s+photos)\\s+(?:is|are)\\s+(?:already\\s+)?(?:ready|done|final)\\b"
+    ],
+    "priority": 2,
+    "reason": "Not stated who is providing the text copy and photos.",
+    "question": "Who will provide the text copy and photos/images, and are they ready now?"
+  },
+  {
+    "id": "website-style-references",
+    "label": "Style references",
+    "category": "style",
+    "keywords": [
+      "style guide",
+      "brand guidelines",
+      "brand colors",
+      "color palette",
+      "moodboard",
+      "figma",
+      "reference site",
+      "example site"
+    ],
+    "patterns": [
+      "\\b(?:reference|example|inspiration)\\s+(?:sites?|links?|urls?)\\b",
+      "https?://\\S+"
+    ],
+    "priority": 2,
+    "reason": "No concrete visual references, brand colors, or design files were shared.",
+    "question": "Can you share 2–3 websites you like or your existing brand guidelines/colors?"
+  },
+  {
+    "id": "website-hosting-domain",
+    "label": "Hosting and domain",
+    "category": "responsibility",
+    "keywords": [
+      "hosting",
+      "domain",
+      "dns",
+      "vercel",
+      "netlify",
+      "cloudflare",
+      "aws",
+      "godaddy",
+      "namecheap",
+      "ssl"
+    ],
+    "patterns": ["\\b(?:[a-z0-9-]+\\.(?:com|org|net|io|co|dev|app))\\b"],
+    "priority": 2,
+    "reason": "Domain ownership and hosting setup responsibilities are not mentioned.",
+    "question": "Do you already own a domain name, and who will set up and pay for hosting?"
+  },
+  {
+    "id": "website-deadline",
+    "label": "Deadline",
+    "category": "date",
+    "keywords": ["deadline", "launch date", "go live", "target date", "due date"],
+    "patterns": [
+      "\\b\\d{1,2}\\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\b",
+      "\\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\s+\\d{1,2}\\b",
+      "\\b\\d{4}-\\d{2}-\\d{2}\\b"
+    ],
+    "priority": 1,
+    "reason": "No target launch date or milestone schedule was given.",
+    "question": "What exact target date do you want the website live?"
+  },
+  {
+    "id": "website-budget",
+    "label": "Budget",
+    "category": "constraint",
+    "keywords": ["budget", "price range", "fixed price", "hourly rate", "cost"],
+    "patterns": ["(?:\\$|USD|EUR|GBP|INR|₹|€|£)\\s*\\d+", "\\b\\d+\\s*(?:usd|eur|gbp|inr)\\b"],
+    "priority": 1,
+    "reason": "No budget or price range was shared to guide scope trade-offs.",
+    "question": "What budget range do you have allocated for this website?"
+  },
+  {
+    "id": "website-definition-of-done",
+    "label": "Definition of done",
+    "category": "decision",
+    "keywords": [
+      "definition of done",
+      "acceptance criteria",
+      "sign-off",
+      "sign off",
+      "handoff",
+      "handover",
+      "deployed live"
+    ],
+    "patterns": [
+      "\\b(?:done\\s+means|considered\\s+complete|launch\\s+checklist|final\\s+approval)\\b"
+    ],
+    "priority": 2,
+    "reason": "Acceptance criteria and launch handoff expectations are not defined.",
+    "question": "What needs to be true for you to consider the project complete and ready for sign-off?"
+  },
+  {
+    "id": "website-revision-rounds",
+    "label": "Revision rounds",
+    "category": "decision",
+    "keywords": ["revisions", "revision rounds", "feedback rounds", "iterations"],
+    "patterns": ["\\b\\d+\\s+(?:rounds?\\s+of\\s+)?revisions?\\b"],
+    "priority": 3,
+    "reason": "Number of feedback or revision rounds is not settled.",
+    "question": "How many rounds of design and content revisions should we include?"
+  }
+]

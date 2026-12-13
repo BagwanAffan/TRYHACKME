@@ -1,0 +1,125 @@
+[
+  {
+    "id": "mobile-platforms",
+    "label": "Target platforms (iOS / Android)",
+    "category": "constraint",
+    "keywords": ["ios", "android", "iphone", "ipad", "cross-platform", "react native", "flutter"],
+    "patterns": ["\\bboth\\s+platforms\\b"],
+    "priority": 1,
+    "reason": "Target mobile operating systems (iOS, Android, or both) are not specified.",
+    "question": "Does the app need to support iOS, Android, or both platforms at launch?"
+  },
+  {
+    "id": "mobile-screens",
+    "label": "Number of screens",
+    "category": "deliverable",
+    "keywords": ["user flow", "wireframes", "app screens", "onboarding"],
+    "patterns": [
+      "\\b(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten)[-\\s]+(?:screens?|views?)\\b"
+    ],
+    "priority": 1,
+    "reason": "Screen count or core app user flows are not defined.",
+    "question": "Roughly how many screens or key flows should be in the first release?"
+  },
+  {
+    "id": "mobile-features",
+    "label": "Core app features",
+    "category": "feature",
+    "keywords": [
+      "push notifications",
+      "offline mode",
+      "camera",
+      "gps",
+      "maps",
+      "payments",
+      "in-app purchase",
+      "chat",
+      "booking"
+    ],
+    "patterns": [],
+    "priority": 1,
+    "reason": "Core mobile features and device integrations are not listed.",
+    "question": "Which must-have features (e.g. push notifications, offline access, payments, maps) are needed for v1?"
+  },
+  {
+    "id": "mobile-auth-backend",
+    "label": "Accounts and backend",
+    "category": "feature",
+    "keywords": [
+      "login",
+      "sign up",
+      "authentication",
+      "backend",
+      "api",
+      "database",
+      "firebase",
+      "supabase",
+      "admin panel"
+    ],
+    "patterns": [],
+    "priority": 1,
+    "reason": "Not stated whether user accounts, a backend server, or an existing API are needed.",
+    "question": "Do users need to sign in, and do you already have a backend/API or need one built?"
+  },
+  {
+    "id": "mobile-store-publishing",
+    "label": "App Store / Play Store publishing",
+    "category": "responsibility",
+    "keywords": ["app store", "play store", "developer account", "testflight", "store submission"],
+    "patterns": [],
+    "priority": 2,
+    "reason": "App Store and Google Play developer account ownership and submission are unclear.",
+    "question": "Do you have Apple/Google developer accounts ready, and who will handle store submission?"
+  },
+  {
+    "id": "mobile-design-assets",
+    "label": "UI designs and brand assets",
+    "category": "style",
+    "keywords": ["figma", "ui design", "mockups", "brand guidelines", "app icon", "design system"],
+    "patterns": [],
+    "priority": 2,
+    "reason": "No UI designs, wireframes, or app icon/brand assets were referenced.",
+    "question": "Do you already have Figma screens or branding, or is UI/UX design part of the scope?"
+  },
+  {
+    "id": "mobile-deadline",
+    "label": "Deadline",
+    "category": "date",
+    "keywords": ["deadline", "launch date", "beta date", "release date"],
+    "patterns": [
+      "\\b\\d{1,2}\\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\b",
+      "\\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\s+\\d{1,2}\\b",
+      "\\b\\d{4}-\\d{2}-\\d{2}\\b"
+    ],
+    "priority": 1,
+    "reason": "No target beta or launch date was specified.",
+    "question": "When do you want a testable beta and the public store release?"
+  },
+  {
+    "id": "mobile-budget",
+    "label": "Budget",
+    "category": "constraint",
+    "keywords": ["budget", "price range", "fixed price", "cost"],
+    "patterns": ["(?:\\$|USD|EUR|GBP|INR|₹|€|£)\\s*\\d+", "\\b\\d+\\s*(?:usd|eur|gbp|inr)\\b"],
+    "priority": 1,
+    "reason": "No budget range was shared for app build and ongoing services.",
+    "question": "What budget range are you targeting for the initial app release?"
+  },
+  {
+    "id": "mobile-definition-of-done",
+    "label": "Definition of done",
+    "category": "decision",
+    "keywords": [
+      "definition of done",
+      "acceptance criteria",
+      "sign-off",
+      "source code",
+      "testflight",
+      "approved in store"
+    ],
+    "patterns": [],
+    "priority": 2,
+    "reason": "Launch and handover expectations (e.g. source repo vs. store approval) are unstated.",
+    "question": "What counts as done—delivering a TestFlight/APK build, passing QA, or store approval?"
+  }
+]

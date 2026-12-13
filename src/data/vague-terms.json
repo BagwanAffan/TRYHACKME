@@ -1,0 +1,660 @@
+[
+  {
+    "term": "modern",
+    "category": "style",
+    "priority": 2,
+    "why": "'modern' is subjective and gives no concrete visual direction.",
+    "question": "Can you share 2–3 reference sites or brands whose visual style feels modern to you?"
+  },
+  {
+    "term": "clean",
+    "category": "style",
+    "priority": 2,
+    "why": "'clean' does not specify layout density, typography, or whitespace preferences.",
+    "question": "What does a clean layout mean for this project (e.g. minimal navigation, single-column layout, lots of whitespace)?"
+  },
+  {
+    "term": "minimal",
+    "category": "style",
+    "priority": 2,
+    "why": "'minimal' can mean anything from stripped-back copy to monochrome branding.",
+    "question": "Which elements are essential to keep visible vs. what should be left out?"
+  },
+  {
+    "term": "minimalist",
+    "category": "style",
+    "priority": 2,
+    "why": "'minimalist' does not define specific colors, fonts, or content limits.",
+    "question": "Do you have brand colors or examples of minimalist designs you like?"
+  },
+  {
+    "term": "sleek",
+    "category": "style",
+    "priority": 3,
+    "why": "'sleek' is a subjective aesthetic adjective with no measurable criteria.",
+    "question": "Are there specific visual references or animations you consider sleek?"
+  },
+  {
+    "term": "beautiful",
+    "category": "style",
+    "priority": 3,
+    "why": "'beautiful' depends entirely on personal taste.",
+    "question": "What visual style, color palette, or examples match what you consider beautiful?"
+  },
+  {
+    "term": "pretty",
+    "category": "style",
+    "priority": 3,
+    "why": "'pretty' is subjective and gives no design guidelines.",
+    "question": "Could you share any reference designs or brand guidelines?"
+  },
+  {
+    "term": "attractive",
+    "category": "style",
+    "priority": 3,
+    "why": "'attractive' does not specify the target audience or visual tone.",
+    "question": "Who is the target audience and what look would appeal to them most?"
+  },
+  {
+    "term": "professional",
+    "category": "style",
+    "priority": 2,
+    "why": "'professional' varies widely by industry (e.g. corporate vs. creative agency).",
+    "question": "What tone should the design convey (e.g. formal corporate, warm boutique, tech-focused)?"
+  },
+  {
+    "term": "polished",
+    "category": "style",
+    "priority": 3,
+    "why": "'polished' does not clarify whether it refers to copy, visuals, or motion.",
+    "question": "Which parts need extra visual finish or custom assets before launch?"
+  },
+  {
+    "term": "fresh",
+    "category": "style",
+    "priority": 3,
+    "why": "'fresh' is subjective and does not specify what to change or keep.",
+    "question": "What feels outdated today that you want to replace?"
+  },
+  {
+    "term": "stylish",
+    "category": "style",
+    "priority": 3,
+    "why": "'stylish' gives no concrete direction on typography, imagery, or colors.",
+    "question": "Do you have moodboards or competitor sites that capture the style you want?"
+  },
+  {
+    "term": "trendy",
+    "category": "style",
+    "priority": 3,
+    "why": "'trendy' shifts quickly and means different things across industries.",
+    "question": "Which current design trends or examples do you want to follow—or avoid?"
+  },
+  {
+    "term": "eye-catching",
+    "category": "style",
+    "priority": 3,
+    "why": "'eye-catching' does not specify whether to emphasize color, motion, or photography.",
+    "question": "What is the main call-to-action or section that needs to stand out?"
+  },
+  {
+    "term": "cool",
+    "category": "style",
+    "priority": 3,
+    "why": "'cool' gives no actionable design or functional requirements.",
+    "question": "What specific look, feel, or interaction would make this feel right to your users?"
+  },
+  {
+    "term": "nice",
+    "category": "style",
+    "priority": 3,
+    "why": "'nice' is generic and leaves visual expectations undefined.",
+    "question": "Can you point to 1–2 examples of what you consider a nice result?"
+  },
+  {
+    "term": "vibrant",
+    "category": "style",
+    "priority": 3,
+    "why": "'vibrant' does not specify exact brand colors or contrast rules.",
+    "question": "Do you have a brand color palette, or should we propose one?"
+  },
+  {
+    "term": "premium",
+    "category": "style",
+    "priority": 2,
+    "why": "'premium' implies high visual finish or bespoke assets without defining scope.",
+    "question": "What brand assets, photography, or interactions are expected for a premium feel?"
+  },
+  {
+    "term": "simple",
+    "category": "feature",
+    "priority": 2,
+    "why": "'simple' does not specify which features or steps should be included or omitted.",
+    "question": "Which exact user actions must be supported in v1, and what can be left out?"
+  },
+  {
+    "term": "easy",
+    "category": "feature",
+    "priority": 2,
+    "why": "'easy' does not clarify who finds it easy (visitors or admins) or which workflow.",
+    "question": "Which specific task needs to be easiest—for customers or for your team managing it?"
+  },
+  {
+    "term": "easy to use",
+    "category": "feature",
+    "priority": 2,
+    "why": "'easy to use' has no measurable workflow or usability criteria.",
+    "question": "Which user flows (e.g. checkout, editing content) are most critical to simplify?"
+  },
+  {
+    "term": "user-friendly",
+    "category": "feature",
+    "priority": 2,
+    "why": "'user-friendly' is subjective and does not specify target user needs or accessibility.",
+    "question": "Who are the primary users and what devices or accessibility requirements matter most?"
+  },
+  {
+    "term": "intuitive",
+    "category": "feature",
+    "priority": 2,
+    "why": "'intuitive' depends on user familiarity and does not define the navigation or flow.",
+    "question": "What user journey should someone follow from landing on the page to completing their goal?"
+  },
+  {
+    "term": "smooth",
+    "category": "style",
+    "priority": 3,
+    "why": "'smooth' can refer to page speed, animations, or checkout steps.",
+    "question": "Are you looking for subtle animations, faster load times, or fewer steps in a workflow?"
+  },
+  {
+    "term": "seamless",
+    "category": "feature",
+    "priority": 2,
+    "why": "'seamless' often hides integration or handoff steps that are not yet specified.",
+    "question": "Which tools, accounts, or steps need to connect without manual work?"
+  },
+  {
+    "term": "engaging",
+    "category": "style",
+    "priority": 3,
+    "why": "'engaging' does not define what keeps visitors interested (video, copy, interactive tools).",
+    "question": "What content or interactive elements do you plan to include to engage visitors?"
+  },
+  {
+    "term": "interactive",
+    "category": "feature",
+    "priority": 2,
+    "why": "'interactive' could mean simple hover states or complex calculators and maps.",
+    "question": "What specific interactive widgets or user inputs are required?"
+  },
+  {
+    "term": "accessible",
+    "category": "constraint",
+    "priority": 2,
+    "why": "'accessible' does not specify a compliance level such as WCAG 2.1 AA.",
+    "question": "Do you require a specific accessibility standard (e.g. WCAG 2.1 AA)?"
+  },
+  {
+    "term": "responsive",
+    "category": "constraint",
+    "priority": 2,
+    "why": "'responsive' does not clarify which breakpoints, tablets, or older browsers must be supported.",
+    "question": "Which screen sizes or devices (mobile, tablet, desktop) are highest priority?"
+  },
+  {
+    "term": "mobile-friendly",
+    "category": "constraint",
+    "priority": 2,
+    "why": "'mobile-friendly' leaves open whether mobile is the primary experience or secondary.",
+    "question": "Should this be designed mobile-first, and are there mobile-only features needed?"
+  },
+  {
+    "term": "fast",
+    "category": "constraint",
+    "priority": 2,
+    "why": "'fast' could mean quick delivery timeline or sub-second page load performance.",
+    "question": "Do you mean fast project turnaround, fast page load speeds, or both?"
+  },
+  {
+    "term": "quick",
+    "category": "date",
+    "priority": 1,
+    "why": "'quick' gives no target completion date or turnaround window.",
+    "question": "What exact target launch date are you aiming for?"
+  },
+  {
+    "term": "lightweight",
+    "category": "constraint",
+    "priority": 3,
+    "why": "'lightweight' does not specify payload size, tech stack limits, or feature cuts.",
+    "question": "Are there specific hosting limits, performance targets, or features to avoid?"
+  },
+  {
+    "term": "high performance",
+    "category": "constraint",
+    "priority": 2,
+    "why": "'high performance' has no benchmark (e.g. Lighthouse score, response time, concurrent users).",
+    "question": "What performance metrics or expected traffic volume should we design for?"
+  },
+  {
+    "term": "optimized",
+    "category": "constraint",
+    "priority": 3,
+    "why": "'optimized' does not state what is being optimized (speed, SEO, conversions, mobile).",
+    "question": "What is the top optimization goal—load speed, search ranking, or conversion rate?"
+  },
+  {
+    "term": "reliable",
+    "category": "constraint",
+    "priority": 2,
+    "why": "'reliable' does not define uptime targets, backups, or error handling needs.",
+    "question": "Are there uptime expectations, monitoring, or backup requirements?"
+  },
+  {
+    "term": "stable",
+    "category": "constraint",
+    "priority": 3,
+    "why": "'stable' gives no testing, browser support, or SLA criteria.",
+    "question": "Which browsers and environments must be tested before sign-off?"
+  },
+  {
+    "term": "robust",
+    "category": "constraint",
+    "priority": 2,
+    "why": "'robust' does not specify edge cases, error recovery, or load requirements.",
+    "question": "What failure cases or heavy-usage scenarios do we need to handle?"
+  },
+  {
+    "term": "bug-free",
+    "category": "constraint",
+    "priority": 3,
+    "why": "'bug-free' does not define acceptance testing criteria or supported devices.",
+    "question": "What acceptance criteria and test devices will be used for final sign-off?"
+  },
+  {
+    "term": "SEO-friendly",
+    "category": "feature",
+    "priority": 2,
+    "why": "'SEO-friendly' could mean basic meta tags or full structured data, sitemaps, and copywriting.",
+    "question": "Do you only need clean metadata and semantic HTML, or full keyword/SEO setup as well?"
+  },
+  {
+    "term": "scalable",
+    "category": "constraint",
+    "priority": 2,
+    "why": "'scalable' has no traffic, data volume, or future growth numbers attached.",
+    "question": "How many users, items, or orders do you expect at launch and in 12 months?"
+  },
+  {
+    "term": "secure",
+    "category": "constraint",
+    "priority": 1,
+    "why": "'secure' does not specify auth, roles, compliance (GDPR/PCI), or data sensitivity.",
+    "question": "What sensitive data will be handled, and are any compliance standards required?"
+  },
+  {
+    "term": "safe",
+    "category": "constraint",
+    "priority": 2,
+    "why": "'safe' does not specify security, privacy, or moderation rules.",
+    "question": "What security, privacy, or content moderation safeguards are expected?"
+  },
+  {
+    "term": "flexible",
+    "category": "feature",
+    "priority": 2,
+    "why": "'flexible' does not state which parts you need to edit or configure later.",
+    "question": "Which sections, settings, or content types do you need to update yourself?"
+  },
+  {
+    "term": "future-proof",
+    "category": "constraint",
+    "priority": 3,
+    "why": "'future-proof' gives no concrete roadmap of upcoming features.",
+    "question": "What phase-2 features do you anticipate adding after launch?"
+  },
+  {
+    "term": "modular",
+    "category": "constraint",
+    "priority": 3,
+    "why": "'modular' does not clarify whether it refers to reusable UI blocks or backend plugins.",
+    "question": "Do you need reusable page blocks for a CMS, or a modular codebase structure?"
+  },
+  {
+    "term": "enterprise-grade",
+    "category": "constraint",
+    "priority": 1,
+    "why": "'enterprise-grade' implies SSO, audit logs, SLAs, or compliance that are not specified.",
+    "question": "Which enterprise requirements (e.g. SSO, RBAC, SLAs, security review) actually apply?"
+  },
+  {
+    "term": "production-ready",
+    "category": "constraint",
+    "priority": 2,
+    "why": "'production-ready' does not define deployment, monitoring, or testing expectations.",
+    "question": "What does production launch include—hosting setup, analytics, error tracking, and QA?"
+  },
+  {
+    "term": "compliant",
+    "category": "constraint",
+    "priority": 1,
+    "why": "'compliant' does not name the regulation or standard (GDPR, HIPAA, ADA, PCI).",
+    "question": "Which specific regulations or legal standards must this comply with?"
+  },
+  {
+    "term": "automated",
+    "category": "feature",
+    "priority": 2,
+    "why": "'automated' does not specify the trigger, action, or external tools involved.",
+    "question": "Which exact tasks should run automatically, and what triggers them?"
+  },
+  {
+    "term": "ASAP",
+    "category": "date",
+    "priority": 1,
+    "why": "'ASAP' gives no specific deadline or launch date.",
+    "question": "What is the exact date you need this delivered by?"
+  },
+  {
+    "term": "quickly",
+    "category": "date",
+    "priority": 1,
+    "why": "'quickly' gives no concrete timeline or target date.",
+    "question": "What target launch date or turnaround time are you working toward?"
+  },
+  {
+    "term": "soon",
+    "category": "date",
+    "priority": 1,
+    "why": "'soon' is relative and does not provide an actual calendar date.",
+    "question": "Can you confirm the exact launch date or week you need this ready?"
+  },
+  {
+    "term": "shortly",
+    "category": "date",
+    "priority": 1,
+    "why": "'shortly' gives no calendar date or milestone schedule.",
+    "question": "When specifically do you need the first draft and final delivery?"
+  },
+  {
+    "term": "urgent",
+    "category": "date",
+    "priority": 1,
+    "why": "'urgent' indicates priority but gives no fixed deadline.",
+    "question": "What is the hard deadline driving this urgency?"
+  },
+  {
+    "term": "urgently",
+    "category": "date",
+    "priority": 1,
+    "why": "'urgently' gives no calendar date or milestone deadline.",
+    "question": "What exact date does this need to go live?"
+  },
+  {
+    "term": "right away",
+    "category": "date",
+    "priority": 1,
+    "why": "'right away' does not specify when work starts or finishes.",
+    "question": "When are you ready to kick off, and what is your target finish date?"
+  },
+  {
+    "term": "immediately",
+    "category": "date",
+    "priority": 1,
+    "why": "'immediately' does not define realistic milestones or a final date.",
+    "question": "What is the earliest realistic launch date you need?"
+  },
+  {
+    "term": "as soon as possible",
+    "category": "date",
+    "priority": 1,
+    "why": "'as soon as possible' gives no specific deadline.",
+    "question": "Do you have a fixed target date or event this needs to be ready for?"
+  },
+  {
+    "term": "eventually",
+    "category": "date",
+    "priority": 2,
+    "why": "'eventually' leaves open whether a feature is in v1 or deferred to phase 2.",
+    "question": "Should this be included in the initial release or deferred to a later phase?"
+  },
+  {
+    "term": "like Amazon",
+    "category": "deliverable",
+    "priority": 1,
+    "why": "'like Amazon' references a massive platform without specifying which features you actually want.",
+    "question": "Which specific parts of Amazon (e.g. product catalog, cart, reviews, search) do you need for v1?"
+  },
+  {
+    "term": "like Airbnb",
+    "category": "deliverable",
+    "priority": 1,
+    "why": "'like Airbnb' leaves unclear whether you need two-sided bookings, maps, payouts, or just listings.",
+    "question": "Which core Airbnb workflows (listings, calendar booking, host accounts, payments) are required?"
+  },
+  {
+    "term": "like Uber",
+    "category": "deliverable",
+    "priority": 1,
+    "why": "'like Uber' implies live GPS, matching, and dual apps unless scoped down.",
+    "question": "Which exact features are needed in v1 vs. simply matching the visual simplicity?"
+  },
+  {
+    "term": "like Netflix",
+    "category": "deliverable",
+    "priority": 1,
+    "why": "'like Netflix' does not clarify whether you need video streaming, subscriptions, or just a card layout.",
+    "question": "Do you mean a similar grid layout, or video hosting and subscription billing too?"
+  },
+  {
+    "term": "like Apple",
+    "category": "style",
+    "priority": 2,
+    "why": "'like Apple' could mean minimalist product pages, custom 3D scroll effects, or typography.",
+    "question": "Which aspects of Apple's site (layout, copy style, animations) do you want to emulate?"
+  },
+  {
+    "term": "similar to",
+    "category": "deliverable",
+    "priority": 2,
+    "why": "'similar to' does not clarify whether you mean visual style, layout, or full functionality.",
+    "question": "When referencing another product, should we match its visual feel, features, or both?"
+  },
+  {
+    "term": "something like",
+    "category": "deliverable",
+    "priority": 2,
+    "why": "'something like' leaves exact deliverables and scope open to interpretation.",
+    "question": "Which specific features from that example are must-haves vs. nice-to-haves?"
+  },
+  {
+    "term": "etc",
+    "category": "feature",
+    "priority": 1,
+    "why": "'etc' leaves the rest of the required items or features unspecified.",
+    "question": "Can you list all remaining items you had in mind behind 'etc.' so nothing is missed?"
+  },
+  {
+    "term": "and so on",
+    "category": "feature",
+    "priority": 1,
+    "why": "'and so on' implies unlisted requirements that could affect scope.",
+    "question": "Could you spell out the full list of items included in 'and so on'?"
+  },
+  {
+    "term": "and more",
+    "category": "feature",
+    "priority": 1,
+    "why": "'and more' hides additional features or pages that need to be scoped.",
+    "question": "What other features or pages are included under 'and more'?"
+  },
+  {
+    "term": "basic",
+    "category": "deliverable",
+    "priority": 2,
+    "why": "'basic' means different feature sets to different clients.",
+    "question": "Which exact pages or features make up your 'basic' version?"
+  },
+  {
+    "term": "standard",
+    "category": "deliverable",
+    "priority": 2,
+    "why": "'standard' assumes shared expectations that have not been written down.",
+    "question": "What specific items do you expect in a standard setup?"
+  },
+  {
+    "term": "advanced",
+    "category": "feature",
+    "priority": 2,
+    "why": "'advanced' does not identify which complex capabilities are required.",
+    "question": "Which specific advanced capabilities are required for launch?"
+  },
+  {
+    "term": "full-featured",
+    "category": "deliverable",
+    "priority": 1,
+    "why": "'full-featured' implies broad scope without naming individual features.",
+    "question": "Can you list the must-have features for launch vs. later phases?"
+  },
+  {
+    "term": "complete",
+    "category": "deliverable",
+    "priority": 2,
+    "why": "'complete' does not clarify whether branding, copy, and hosting are in scope.",
+    "question": "Does 'complete' include copywriting, branding, hosting setup, and post-launch support?"
+  },
+  {
+    "term": "end-to-end",
+    "category": "responsibility",
+    "priority": 1,
+    "why": "'end-to-end' blurs which tasks the client handles vs. what the builder delivers.",
+    "question": "Which steps (design, copy, development, domain, hosting) are on our side vs. yours?"
+  },
+  {
+    "term": "all-in-one",
+    "category": "deliverable",
+    "priority": 1,
+    "why": "'all-in-one' packs multiple tools into one request without defining boundaries.",
+    "question": "Which core functions must live in this tool vs. link out to existing tools?"
+  },
+  {
+    "term": "a few",
+    "category": "deliverable",
+    "priority": 2,
+    "why": "'a few' gives no exact count for estimation.",
+    "question": "Roughly how many items/pages do you have in mind (e.g. 3–5)?"
+  },
+  {
+    "term": "several",
+    "category": "deliverable",
+    "priority": 2,
+    "why": "'several' is an unquantified count.",
+    "question": "Can you give an approximate number or list of items?"
+  },
+  {
+    "term": "some",
+    "category": "feature",
+    "priority": 3,
+    "why": "'some' does not specify exact items or quantities.",
+    "question": "Which specific items or how many are needed?"
+  },
+  {
+    "term": "various",
+    "category": "feature",
+    "priority": 2,
+    "why": "'various' leaves categories, options, or formats unspecified.",
+    "question": "Which specific types or options need to be supported?"
+  },
+  {
+    "term": "many",
+    "category": "constraint",
+    "priority": 2,
+    "why": "'many' gives no scale estimate (tens vs. thousands).",
+    "question": "What approximate count or scale should we plan for?"
+  },
+  {
+    "term": "affordable",
+    "category": "constraint",
+    "priority": 1,
+    "why": "'affordable' gives no budget range to scope the solution.",
+    "question": "What budget range are you targeting for this project?"
+  },
+  {
+    "term": "cheap",
+    "category": "constraint",
+    "priority": 1,
+    "why": "'cheap' does not state an actual budget ceiling or scope trade-offs.",
+    "question": "What is your maximum budget, and which features can be simplified to fit it?"
+  },
+  {
+    "term": "reasonable",
+    "category": "constraint",
+    "priority": 2,
+    "why": "'reasonable' is subjective regarding budget, timeline, or terms.",
+    "question": "What budget or timeline range feels reasonable to you?"
+  },
+  {
+    "term": "cost-effective",
+    "category": "constraint",
+    "priority": 2,
+    "why": "'cost-effective' does not specify build budget vs. ongoing hosting/SaaS costs.",
+    "question": "Do you have a target build budget and a monthly limit for hosting/tools?"
+  },
+  {
+    "term": "budget-friendly",
+    "category": "constraint",
+    "priority": 1,
+    "why": "'budget-friendly' provides no concrete budget figure.",
+    "question": "What budget range should we keep the scope within?"
+  },
+  {
+    "term": "good quality",
+    "category": "constraint",
+    "priority": 3,
+    "why": "'good quality' has no measurable acceptance criteria.",
+    "question": "What quality or testing benchmarks matter most before launch?"
+  },
+  {
+    "term": "high quality",
+    "category": "constraint",
+    "priority": 3,
+    "why": "'high quality' does not define design, code, or content standards.",
+    "question": "What specific deliverables or review checkpoints define high quality for you?"
+  },
+  {
+    "term": "best practices",
+    "category": "constraint",
+    "priority": 3,
+    "why": "'best practices' can refer to security, SEO, accessibility, or coding style.",
+    "question": "Which standards (accessibility, SEO, security, analytics) are mandatory?"
+  },
+  {
+    "term": "best-in-class",
+    "category": "style",
+    "priority": 3,
+    "why": "'best-in-class' sets an open-ended standard with no concrete benchmark.",
+    "question": "Which competitor or benchmark defines 'best-in-class' for you?"
+  },
+  {
+    "term": "world-class",
+    "category": "style",
+    "priority": 3,
+    "why": "'world-class' is aspirational rather than an actionable requirement.",
+    "question": "Which concrete features or design references best reflect your expectations?"
+  },
+  {
+    "term": "whatever works",
+    "category": "decision",
+    "priority": 2,
+    "why": "'whatever works' defers a decision that may later cause rework.",
+    "question": "Would you like us to propose one default option for you to approve?"
+  },
+  {
+    "term": "up to you",
+    "category": "decision",
+    "priority": 2,
+    "why": "'up to you' leaves an open decision without confirming who has final sign-off.",
+    "question": "Who will give final approval if we choose the layout or tech stack?"
+  }
+]

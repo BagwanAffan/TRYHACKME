@@ -1,0 +1,119 @@
+[
+  {
+    "id": "content-volume-format",
+    "label": "Volume and length",
+    "category": "deliverable",
+    "keywords": ["word count", "runtime", "duration", "aspect ratio", "16:9", "9:16"],
+    "patterns": [
+      "\\b\\d+\\s*(?:words?|minutes?|mins?|seconds?|secs?)\\b",
+      "\\b(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten)[-\\s]+(?:posts?|articles?|videos?|scripts?|emails?|episodes?|reels?)\\b"
+    ],
+    "priority": 1,
+    "reason": "Length, word count, runtime, or quantity of content deliverables is missing.",
+    "question": "How many pieces do you need, and what target length (word count or video runtime) should each be?"
+  },
+  {
+    "id": "content-source-material",
+    "label": "Source material and inputs",
+    "category": "responsibility",
+    "keywords": [
+      "raw footage",
+      "b-roll",
+      "interview",
+      "notes",
+      "brief",
+      "outline",
+      "product info",
+      "we will provide"
+    ],
+    "patterns": [
+      "\\b(?:we|i)\\s+(?:will|can|'ll)\\s+(?:provide|send|share)\\s+(?:the\\s+)?(?:footage|clips|notes|outline|research|data)\\b"
+    ],
+    "priority": 2,
+    "reason": "Unclear whether raw footage, product notes, or research inputs will be supplied.",
+    "question": "What raw materials (footage, audio, product notes, interviews) will you provide?"
+  },
+  {
+    "id": "content-tone-style",
+    "label": "Tone, voice, and style",
+    "category": "style",
+    "keywords": [
+      "tone of voice",
+      "style guide",
+      "brand voice",
+      "captions",
+      "subtitles",
+      "music",
+      "voiceover",
+      "formal",
+      "casual"
+    ],
+    "patterns": [],
+    "priority": 2,
+    "reason": "Desired tone of voice, pacing, or editing style (captions, music, voiceover) is unclear.",
+    "question": "What tone or editing style should we match, and can you share 1–2 examples?"
+  },
+  {
+    "id": "content-audience-goal",
+    "label": "Audience and call to action",
+    "category": "feature",
+    "keywords": [
+      "target audience",
+      "cta",
+      "call to action",
+      "seo keywords",
+      "youtube",
+      "linkedin",
+      "instagram",
+      "tiktok"
+    ],
+    "patterns": [],
+    "priority": 2,
+    "reason": "Target platform, audience, and primary call-to-action are not specified.",
+    "question": "Where will this content be published, who is it for, and what action should readers/viewers take?"
+  },
+  {
+    "id": "content-publishing",
+    "label": "Publishing and format delivery",
+    "category": "responsibility",
+    "keywords": ["mp4", "mov", "google doc", "markdown", "cms", "thumbnail", "upload"],
+    "patterns": [],
+    "priority": 3,
+    "reason": "Final delivery format and who handles uploading/publishing are not specified.",
+    "question": "Which file format do you want delivered, and will you upload it or should we?"
+  },
+  {
+    "id": "content-deadline",
+    "label": "Deadline",
+    "category": "date",
+    "keywords": ["deadline", "publish date", "due date", "campaign date"],
+    "patterns": [
+      "\\b\\d{1,2}\\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\b",
+      "\\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\s+\\d{1,2}\\b",
+      "\\b\\d{4}-\\d{2}-\\d{2}\\b"
+    ],
+    "priority": 1,
+    "reason": "No draft or final publishing deadline was provided.",
+    "question": "When do you need the first draft and the final approved version?"
+  },
+  {
+    "id": "content-budget",
+    "label": "Budget",
+    "category": "constraint",
+    "keywords": ["budget", "price range", "per word", "per video", "cost"],
+    "patterns": ["(?:\\$|USD|EUR|GBP|INR|₹|€|£)\\s*\\d+", "\\b\\d+\\s*(?:usd|eur|gbp|inr)\\b"],
+    "priority": 1,
+    "reason": "No budget or rate expectation was mentioned.",
+    "question": "What budget do you have set aside for this content?"
+  },
+  {
+    "id": "content-revision-rounds",
+    "label": "Revision rounds and approval",
+    "category": "decision",
+    "keywords": ["revisions", "revision rounds", "edits", "sign-off", "approval"],
+    "patterns": ["\\b\\d+\\s+(?:rounds?\\s+of\\s+)?(?:revisions?|edits?)\\b"],
+    "priority": 2,
+    "reason": "Review process and revision rounds are not specified.",
+    "question": "How many rounds of edits are included, and who gives final sign-off?"
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "id": "design-deliverables",
+    "label": "Exact design deliverables",
+    "category": "deliverable",
+    "keywords": ["style guide", "brand kit", "social media kit", "packaging", "icon set"],
+    "patterns": [
+      "\\b(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten)[-\\s]+(?:logos?|posters?|banners?|screens?|mockups?|concepts?|variations?)\\b"
+    ],
+    "priority": 1,
+    "reason": "Exact deliverable count, concepts, or variations are not specified.",
+    "question": "How many final design pieces or initial concepts do you expect to receive?"
+  },
+  {
+    "id": "design-formats",
+    "label": "File formats and dimensions",
+    "category": "constraint",
+    "keywords": [
+      "svg",
+      "png",
+      "pdf",
+      "figma",
+      "ai",
+      "psd",
+      "print-ready",
+      "cmyk",
+      "rgb",
+      "dimensions",
+      "aspect ratio",
+      "source files"
+    ],
+    "patterns": ["\\b\\d+\\s*[x×]\\s*\\d+\\b", "\\b(?:a4|a3|letter|1080p|4k)\\b"],
+    "priority": 2,
+    "reason": "Required export formats, print specs, or pixel dimensions are missing.",
+    "question": "Which file formats (e.g. SVG, PNG, PDF, Figma) and dimensions/print sizes do you need?"
+  },
+  {
+    "id": "design-brand-assets",
+    "label": "Existing brand assets",
+    "category": "responsibility",
+    "keywords": [
+      "brand guidelines",
+      "existing logo",
+      "brand colors",
+      "fonts",
+      "typography",
+      "we will provide",
+      "assets ready"
+    ],
+    "patterns": [
+      "\\b(?:our|my)\\s+(?:logo|colors|fonts|copy|photos|assets)\\s+(?:is|are)\\s+(?:ready|attached|included)\\b"
+    ],
+    "priority": 2,
+    "reason": "Unclear what copy, photos, fonts, or brand guidelines already exist.",
+    "question": "Do you have existing brand colors, fonts, logos, or copy to supply?"
+  },
+  {
+    "id": "design-style-references",
+    "label": "Visual style references",
+    "category": "style",
+    "keywords": ["moodboard", "reference", "inspiration", "dribbble", "behance", "pinterest"],
+    "patterns": ["https?://\\S+"],
+    "priority": 2,
+    "reason": "No visual references or moodboard examples were provided.",
+    "question": "Can you share 2–3 examples of designs whose style matches what you want?"
+  },
+  {
+    "id": "design-usage-audience",
+    "label": "Target audience and usage",
+    "category": "feature",
+    "keywords": [
+      "target audience",
+      "customers",
+      "print",
+      "billboard",
+      "instagram",
+      "packaging",
+      "web"
+    ],
+    "patterns": [],
+    "priority": 2,
+    "reason": "Where the design will be used and who it is aimed at are not stated.",
+    "question": "Where will these designs be displayed (web, social, print) and who is the target audience?"
+  },
+  {
+    "id": "design-deadline",
+    "label": "Deadline",
+    "category": "date",
+    "keywords": ["deadline", "event date", "print date", "due date"],
+    "patterns": [
+      "\\b\\d{1,2}\\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\b",
+      "\\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\s+\\d{1,2}\\b",
+      "\\b\\d{4}-\\d{2}-\\d{2}\\b"
+    ],
+    "priority": 1,
+    "reason": "No delivery date for first concepts or final artwork was given.",
+    "question": "When do you need initial concepts and final print/digital files?"
+  },
+  {
+    "id": "design-budget",
+    "label": "Budget",
+    "category": "constraint",
+    "keywords": ["budget", "price range", "fixed price", "cost"],
+    "patterns": ["(?:\\$|USD|EUR|GBP|INR|₹|€|£)\\s*\\d+", "\\b\\d+\\s*(?:usd|eur|gbp|inr)\\b"],
+    "priority": 1,
+    "reason": "No budget range was specified.",
+    "question": "What budget range do you have in mind for this design work?"
+  },
+  {
+    "id": "design-revision-rounds",
+    "label": "Revision rounds and sign-off",
+    "category": "decision",
+    "keywords": ["revisions", "revision rounds", "feedback", "sign-off", "approval"],
+    "patterns": ["\\b\\d+\\s+(?:rounds?\\s+of\\s+)?revisions?\\b"],
+    "priority": 2,
+    "reason": "Revision limits and final sign-off owner are not specified.",
+    "question": "How many revision rounds should be included, and who gives final approval?"
+  }
+]
